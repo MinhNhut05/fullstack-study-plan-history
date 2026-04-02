@@ -1,0 +1,13 @@
+{
+  "workflow": "interactive",
+  "gates": {
+    "researcher": false,
+    "plan_checker": false,
+    "verifier": false
+  },
+  "model_profile": "balanced",
+  "planning": {
+    "commit_docs": false,
+    "search_gitignored": false
+  }
+}
